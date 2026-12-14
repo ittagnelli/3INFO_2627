@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An introduction to localhost and loopback networking, with related images.">
+  <title>Localhost</title>
+  <style>
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    figure {
+      margin: 24px 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    figcaption {
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <h1>Localhost</h1>
+        <p>In computer networking, localhost is a hostname that refers to the current computer used to access it. It is used to access network services running on the host via the loopback network interface.</p>
+      </header>
+
+      <section>
+        <h2>Loopback</h2>
+        <p>The local loopback mechanism lets a computer run network services without requiring a physical network interface. The name localhost normally resolves to the IPv4 address <code>127.0.0.1</code> and the IPv6 address <code>::1</code>.</p>
+
+        <figure>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Loopback.svg/640px-Loopback.svg.png"
+            alt="Diagram of a loopback connection">
+          <figcaption>Image loaded from an absolute web address.</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="images/loopback-diagram.svg"
+            alt="Diagram of a computer communicating with itself using localhost">
+          <figcaption>Image loaded from the local images folder using a relative path.</figcaption>
+        </figure>
+
+        <figure>
+          <a href="https://en.wikipedia.org/wiki/Localhost">
+            <img
+              src="images/loopback-diagram.svg"
+              alt="Open the Wikipedia article about localhost">
+          </a>
+          <figcaption>Select the image to open the original Wikipedia article about localhost.</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Name resolution</h2>
+        <p>The operating system's hosts file commonly maps localhost to loopback addresses:</p>
+        <pre><code>127.0.0.1    localhost
+::1          localhost</code></pre>
+        <p>Queries for localhost should normally be resolved locally rather than forwarded to remote name servers.</p>
+      </section>
+
+      <section>
+        <h2>Packet processing</h2>
+        <p>Packets sent to a loopback address are processed within the TCP/IP stack. They do not leave the computer or pass through a physical network interface. This makes loopback useful for software testing and local services.</p>
+      </section>
+
+      <footer>
+        <h2>Source</h2>
+        <p>Based on the original article: <a href="https://en.wikipedia.org/wiki/Localhost">Wikipedia — Localhost</a>.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

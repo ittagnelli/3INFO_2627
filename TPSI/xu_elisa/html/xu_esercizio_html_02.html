@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An overview of localhost, loopback networking, name resolution, IETF standards, packet processing, and special cases.">
+  <title>Localhost</title>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <h1>Localhost</h1>
+        <p>In computer networking, localhost is a hostname that refers to the current computer used to access it. It is used to access network services running on the host via the loopback network interface. Using the loopback interface bypasses local network interface hardware.</p>
+      </header>
+
+      <section>
+        <h2>Loopback</h2>
+        <p>The local loopback mechanism may be used to run a network service on a host without requiring a physical network interface, or without making the service accessible from the networks the computer may be connected to. For example, a locally installed website may be accessed from a web browser using the URL <code>http://localhost</code> to display its home page.</p>
+        <p>The name localhost normally resolves to the IPv4 loopback address <code>127.0.0.1</code> and to the IPv6 address <code>::1</code>.</p>
+      </section>
+
+      <section>
+        <h2>Name resolution</h2>
+        <p>IPv4 network standards reserve the entire address block <code>127.0.0.0/8</code> for loopback purposes. Any packet sent to one of these addresses is looped back. The address <code>127.0.0.1</code> is the standard address for IPv4 loopback traffic. Some systems can use other addresses in the block to run multiple server applications on the same host. The IPv6 standard assigns only one loopback address: <code>::1</code>.</p>
+        <p>The name localhost is normally mapped to IP addresses in the operating system's hosts file:</p>
+        <pre><code>127.0.0.1    localhost
+::1          localhost</code></pre>
+        <p>The name may also be resolved by Domain Name System (DNS) servers, but queries for localhost should be resolved locally and should not be forwarded to remote name servers.</p>
+        <p>Localhost may be mapped to other IPv4 loopback addresses, and other names may be assigned to loopback addresses. Mapping localhost to addresses outside the designated loopback range is not guaranteed to work as intended, because applications may handle the name internally.</p>
+        <p>In the Domain Name System, localhost is reserved as a top-level domain name to avoid confusion with its use as a loopback hostname. IETF standards prohibit domain name registrars from assigning the name localhost.</p>
+      </section>
+
+      <section>
+        <h2>IETF standards</h2>
+        <p>The name localhost is reserved for loopback purposes by RFC 6761, “Special-Use Domain Names.” The standard sets out special rules for using the name in the Domain Name System:</p>
+        <ul>
+          <li>An IPv4 or IPv6 address query for localhost must resolve to the respective loopback address.</li>
+          <li>Applications may resolve the name to a loopback address themselves or pass it to the local name resolver.</li>
+          <li>A name resolver should return the appropriate loopback addresses for address queries and negative responses for other record types. Queries for localhost should not be sent to caching name servers.</li>
+          <li>Caching name servers should not request name server records for localhost or forward its resolution to authoritative name servers.</li>
+          <li>DNS registrars must not delegate domain names in the top-level domain localhost.</li>
+          <li>Authoritative name servers that receive queries for localhost should resolve them appropriately.</li>
+        </ul>
+        <p>The IPv4 loopback addresses are reserved by the IETF “Special Use IPv4 Addresses” standard (RFC 5735). This reservation dates back to the 1986 “Assigned Numbers” standard (RFC 990).</p>
+        <p>The IETF “IP Version 6 Addressing Architecture” standard (RFC 4291) reserves the IPv6 loopback address <code>::1</code>. It cannot be assigned to a physical interface or used as the source or destination address in packets sent to remote hosts. Such packets should not be routed and should be dropped by routers or hosts that receive them.</p>
+      </section>
+
+      <section>
+        <h2>Packet processing</h2>
+        <p>Packets sent to a loopback address are processed within the TCP/IP stack. They are never passed to a network interface controller (NIC) or hardware driver, and they must not leave the computer or be routed. This allows software testing and local services to work without network interface hardware.</p>
+        <p>Looped-back packets are distinguished from other packets by the special IP address they are sent to. The receiving services respond according to that destination. For example, an HTTP service could route packets addressed to <code>127.0.0.99:80</code> and <code>127.0.0.100:80</code> to different web servers, or to one server that returns different pages. The hosts file can provide names for each address to simplify testing.</p>
+        <p>Packets received on a non-loopback interface with a loopback source or destination address must be dropped. These are sometimes called Martian packets. Bogon filtering can help avoid problems caused by such packets.</p>
+      </section>
+
+      <section>
+        <h2>Special cases</h2>
+        <p>MySQL distinguishes between the hostname localhost and the addresses <code>127.0.0.1</code> and <code>::1</code>. When an application uses localhost as the destination, the MySQL interface connects to the database using a Unix domain socket. A TCP connection through the loopback interface requires using the explicit address.</p>
+        <p>One notable exception to the use of <code>127.0.0.0/8</code> addresses is Multiprotocol Label Switching (MPLS) traceroute error detection. Because these addresses are not routable, they can help prevent faulty packets from being delivered to end users.</p>
+      </section>
+
+      <footer>
+        <p>Source: <a href="https://en.wikipedia.org/wiki/Localhost">Wikipedia, “Localhost”</a>.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
