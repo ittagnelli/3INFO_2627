@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An introduction to localhost and loopback networking, with related images.">
+  <title>Localhost</title>
+  <style>
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    figure {
+      margin: 24px 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    figcaption {
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <h1>Localhost</h1>
+        <p>In <b>computer</b> <i>networking</i>, <strong>localhost</strong><sup><abbr title="Request for Comments">RFC</abbr></sup> is a <b>hostname</b> that refers to the <b>current</b> computer used to <b>access</b> it. It is used to access network <b>services</b> running on the <i>host</i> via the <strong>loopback</strong> network <i>interface</i>.</p>
+      </header>
+
+      <section>
+        <h2>Loopback</h2>
+        <p>The <del>global</del> <ins>local</ins> loopback <em>mechanism</em> lets a computer run <del>internet</del> <ins>network</ins> services <em>without</em> requiring a <em>physical</em> network interface. The name localhost <em>normally</em> <mark>resolves</mark> to the <abbr title="Internet Protocol version 4">IPv</abbr><sub>4</sub> <mark>address</mark> <code><strong>127.0.0.1</strong></code> and the <abbr title="Internet Protocol version 6">IPv</abbr><sub>6</sub> address <code><strong>::1</strong></code>.</p>
+
+        <blockquote cite="https://ietf.org">
+          <p>An IPv4 or IPv6 address query for the name localhost must always resolve to the respective loopback address. Queries for localhost should not be sent to caching name servers.</p>
+        </blockquote>
+
+        <figure>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Loopback.svg/640px-Loopback.svg.png"
+            alt="Diagram of a loopback connection">
+          <figcaption>Image loaded from an absolute web address.</figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="images/loopback-diagram.svg"
+            alt="Diagram of a computer communicating with itself using localhost">
+          <figcaption>Image loaded from the local images folder using a relative path.</figcaption>
+        </figure>
+
+        <figure>
+          <a href="https://en.wikipedia.org/wiki/Localhost">
+            <img
+              src="images/loopback-diagram.svg"
+              alt="Open the Wikipedia article about localhost">
+          </a>
+          <figcaption>Select the image to open the original Wikipedia article about localhost.</figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Name resolution</h2>
+        <p>The operating system's <i>hosts</i> file <small>commonly</small> <mark>maps</mark> localhost to loopback <del>names</del> <ins>addresses</ins>, meaning that <q>localhost normally resolves to 127.0.0.1</q> via <abbr title="Domain Name System">DNS</abbr> or local settings:</p>
+        <pre><code>127.0.0.1    localhost
+::1          localhost</code></pre>
+        <p>Queries for <q>localhost</q> should normally be <mark>resolved</mark> <em>locally</em> <small>rather</small> than <small>forwarded</small> to <small>remote</small> name <small>servers</small>.</p>
+      </section>
+
+      <section>
+        <h2>Packet processing</h2>
+        <p>Packets sent to a loopback address are processed within the <strong><abbr title="Transmission Control Protocol/Internet Protocol">TCP/IP</abbr></strong> <i>stack</i>. They do not <del>exit</del> <ins>leave</ins> the computer or pass through a physical network interface. This makes loopback <del>helpful</del> <ins>useful</ins> for software <mark>testing</mark> and local services. In some cases, invalid packets received on external interfaces are known as <q>Martian packets</q>.</p>
+      </section>
+
+      <footer>
+        <h2>Source</h2>
+        <p>Based on the original article: <cite><a href="https://en.wikipedia.org/wiki/Localhost">Wikipedia — Localhost</a></cite> and <cite>Special-Use Domain Names (RFC 6761)</cite> by Stuart Cheshire and Marc Krochmal.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
