@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Gabriel Neri">
+    <title>Esercizio 8 - Gabriel Neri</title>
+</head>
+<body>
+    <h1>Esercitazione 8</h1>
+    
+    <h2>Loopback</h2>
+    <blockquote>
+        <p>
+            In <u>computer</u> networking, <b>localhost</b> is a <u>hostname</u> that refers to the <s>old</s> current computer used to access it. 
+            The name <b>localhost</b> is reserved for <b>loopback</b> purposes.[1] 
+            It is used to access the <u>network</u> services that are running on the <u>host</u> via the <b>loopback</b> network interface.
+            <q>Using the <b>loopback</b> interface bypasses any <s>external</s> local network interface hardware.</q>
+        </p>
+        <p>— Tratto da <cite>Wikipedia: Localhost</cite></p>
+    </blockquote>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Internet_map_1024.jpg" width="250" alt="Mappa di Internet">
+
+    <hr>
+
+    <h2>Name resolution</h2>
+    <p>
+        The <mark>name localhost</mark> normally <small>resolves</small> to the <abbr title="Internet Protocol version 4">IPv4</abbr> loopback address 127.0.0.1, 
+        and to the <abbr title="Internet Protocol version 6">IPv6</abbr> <mark>loopback address</mark> ::1. 
+        <mark>This resolution is normally configured</mark> by the following lines in the <abbr title="Operating System">OS</abbr>'s <u>hosts</u> file: 
+        127.0.0.1 localhost ::1 localhost. 
+        <mark>The name may also be resolved by <abbr title="Domain Name System">DNS</abbr></mark> <small>servers</small>, 
+        but there are <small>special</small> considerations[1] <s>ignoring</s> <s>blocking</s> <s>limiting</s> governing the use of this name.
+    </p>
+
+    <hr>
+
+    <h2>Esempi pratici</h2>
+    <p>Per leggere un file, usa il comando: <code>cat</code></p>
+
+    <p>Contenuto tipico del file di configurazione <code>/etc/hosts</code>:</p>
+    <pre>
+127.0.0.1       localhost
+::1             localhost ip6-localhost ip6-loopback
+    </pre>
+
+    <hr>
+
+    <h2>Statistiche e Test di Rete Localhost</h2>
+    <p>
+        <b>Metriche di rete (Meter):</b><br>
+        Utilizzo banda loopback (127.0.0.1): <meter value="0.2" min="0" max="1">20%</meter><br>
+        Spazio blocco IPv4 riservato (127.0.0.0/8): <meter value="16777216" min="0" max="16777216">100%</meter><br>
+        Latenza risposta ping (ms): <meter value="1" min="0" max="100" low="20" high="80" optimum="5">1ms</meter><br>
+        Affidabilità risoluzione file hosts: <meter value="0.95" min="0" max="1">95%</meter><br>
+        Carico CPU servizio locale: <meter value="0.35" min="0" max="1">35%</meter>
+    </p>
+
+    <p>
+        <b>Avanzamento operazioni (Progress):</b><br>
+        Lettura file <code>/etc/hosts</code>: <progress value="100" max="100">100%</progress><br>
+        Risoluzione indirizzo IPv4 (127.0.0.1): <progress value="85" max="100">85%</progress><br>
+        Risoluzione indirizzo IPv6 (::1): <progress value="70" max="100">70%</progress><br>
+        Invio pacchetti di test (Ping): <progress value="45" max="100">45%</progress><br>
+        Verifica bypass hardware di rete: <progress value="100" max="100">100%</progress>
+    </p>
+
+
+</body>
+</html>

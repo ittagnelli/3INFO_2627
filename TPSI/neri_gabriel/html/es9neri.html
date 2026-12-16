@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Gabriel Neri">
+    <title>Esercizio 9 - Gabriel Neri</title>
+</head>
+<body>
+    <h1>Esercitazione 9 &mdash; Localhost</h1>
+    
+    <h2>Loopback</h2>
+    <blockquote>
+        <p>
+            In <u>computer</u> networking, <b>localhost</b> is a <u>hostname</u> that refers to the <s>old</s> current computer used to access it. 
+            The name <b>localhost</b> is reserved for <b>loopback</b> purposes &copy;. 
+            <q>Using the <b>loopback</b> interface bypasses any <s>external</s> local network interface hardware.</q>
+        </p>
+        <p>&mdash; Tratto da <cite>Wikipedia&reg;: Localhost</cite></p>
+    </blockquote>
+
+    <img src="https://wikimedia.org" width="250" alt="Mappa di Internet">
+    <img src="https://wikimedia.org" width="250" alt="Schema Sistema Operativo">
+
+    <hr>
+
+    <h2>Name resolution</h2>
+    <p>
+        The <mark>name localhost</mark> normally <small>resolves</small> to the <abbr title="Internet Protocol version 4">IPv4</abbr> loopback address 127.0.0.1 &amp; to the <abbr title="Internet Protocol version 6">IPv6</abbr> <mark>loopback address</mark> ::1. 
+        <mark>This resolution is normally configured</mark> in the <abbr title="Operating System">OS</abbr>'s <u>hosts</u> file. 
+        <mark>The name may also be resolved by <abbr title="Domain Name System">DNS</abbr></mark> <small>servers</small>, with <small>special</small> rules.
+    </p>
+
+    <p>Cronologia degli standard di rete:</p>
+    <ol>
+        <li>1981: Riserva iniziale del blocco di rete</li>
+        <li>1986: Assegnazione ufficiale al loopback</li>
+        <li>1995: Definizione dell'indirizzo IPv6</li>
+        <li>2013: Conferma finale delle regole speciali</li>
+    </ol>
+
+    <p>Regole principali del loopback:</p>
+    <ul>
+        <li>Il dominio <code>.localhost</code> resta riservato</li>
+        <li>Le richieste non vanno ai server radice</li>
+        <li>Il blocco IPv4 ha &gt; 16 milioni di indirizzi</li>
+        <li>Il blocco IPv6 ha &lt; 2 indirizzi totali</li>
+    </ul>
+
+    <hr>
+
+    <h2>Esempi pratici</h2>
+    <p>Per leggere un file, usa il comando: <code>cat</code></p>
+    <p>Contenuto tipico di <code>/etc/hosts</code>:</p>
+    <pre>127.0.0.1       localhost
+::1             localhost ip6-localhost ip6-loopback</pre>
+
+    <hr>
+
+    <h2>Statistiche e Test</h2>
+    <p>
+        Utilizzo banda: <meter value="0.2" min="0" max="1">20%</meter><br>
+        Spazio IPv4: <meter value="16777216" min="0" max="16777216">100%</meter><br>
+        Latenza ping: <meter value="1" min="0" max="100" low="20" high="80" optimum="5">1ms</meter><br>
+        File hosts: <meter value="0.95" min="0" max="1">95%</meter><br>
+        Carico CPU: <meter value="0.35" min="0" max="1">35%</meter>
+    </p>
+
+    <p>Lettura file hosts: <progress value="100" max="100">100%</progress></p>
+    <p>Risoluzione IPv4: <progress value="85" max="100">85%</progress></p>
+    <p>Risoluzione IPv6: <progress value="70" max="100">70%</progress></p>
+    <p>Test Ping: <progress value="45" max="100">45%</progress></p>
+    <p>Bypass hardware: <progress value="100" max="100">100%</progress></p>
+
+</body>
+</html>
