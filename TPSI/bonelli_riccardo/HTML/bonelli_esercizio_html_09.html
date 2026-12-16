@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="it"> 
+<head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Riccardo Bonelli" />
+    <meta name="description" content="Template HTML" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="100">
+    <title>Es 2 HTML</title>
+    <style>
+      body {background-color: rgb(252, 21, 4);}
+      h1 {color: rgb(0, 0, 0);}
+      p1 {color: rgb(0, 0, 0);}
+    </style>
+</head>
+<body>
+<hr>
+<h1>Localhost</h1>
+    <p>In <b>computer networking</b>, <strong>localhost</strong> is a <em>hostname</em> <small>that</small> refers to the current <strong>computer</strong> used to access it. <br> The name <strong>localhost</strong> is reserved for <strong>loopback</strong> purposes.<del>It</del> <ins>is</ins> used to access the <bold>network</bold>services <br> that are running on the host <ins>via</ins> <del>the</del> loopback <b>network interface</b>. Using the <mark>loopback</mark> interface bypasses <br><small>any</small> local 
+        
+       <span style="color: black;">network interface hardware.</span> </p> <br>
+
+        <img src="./img/fiber-optic-cables-connected-to-computer-network-server.webp" width="250" alt="1990 network card ">
+
+<h1>Loopback</h1>
+
+        <p>The local <span style="color: rgb(0, 255, 213);">loopback</span mechanism may be used to run a network service on a host without requiring a physical <br> <mark>network</mark> interface, or without making the <mark>service</mark> accessible from the <b>networks</b> the <b>computer</b> may <del>be</del> <br> <ins>connected</ins> to. For example, a <mark>locally</mark> <em>installed</em> website <small>may</small> <del>be</del> accessed from a <em>Web browser</em> <br>
+            <small>the URL http://localhost to display its home page</small>.</p>
+
+            <img src="https://www.aruba.it/magazine/risorse-per-la-digital-strategy/come-funziona-la-connessione-a-localhost.aspx" height="200" width="200" loopback interface">
+
+
+            <p> <span style="color: rgb(255, 196, 0);">IPv4</span> <b>network standards</b> reserve the entire <em>address</em> <del>block 127<sub>5</sub>.0.0.0/8</del> <ins>(more than 16<sup>10</sup> million addresses)</ins> for <em>loopback</em> purposes. <br><small>That</small> means any packet sent <ins>to</ins> <del>any of</del> those <mark>addresses</mark> is <strong>looped</strong> back.</p>
+
+<a href="https://en.wikipedia.org/wiki/IPv4" target="_blank">
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/IPv4_Packet-en.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" width="250" alt="IPv4 protocol"/>
+
+</a>
+<hr>
+<h1>Name resolution</h1>
+    <p>IPv4 network standards reserve the entire address block 127.0.0.0/8 (more than 16 million addresses) for loopback purposes.[2] That means any packet sent to any of those addresses is looped back. The address 127.0.0.1 is the standard address for IPv4 loopback traffic; the rest are not supported by all operating systems. However, they can be used to set up multiple server applications on the host, all listening on the same port number. The IPv6 standard assigns only a single address for loopback: ::1.
+        The resolution of the name localhost to one or more IP addresses is normally configured by the following lines in the operating system's hosts file:
+        127.0.0.1    localhost
+        ::1          localhost
+        
+        <q>The name may also be resolved by Domain Name System <abbr>(DNS)</abbr> servers</q>, but queries for this name should be resolved locally, and should not be forwarded to remote name servers.
+        
+        <q>In addition to the mapping of localhost to the loopback addresses (127.0.0.1 and ::1)</q>, localhost may also be mapped to other IPv4 (loopback) addresses and it is also possible to assign other, or additional, names to any loopback address. The mapping of localhost to addresses other than the designated loopback address range in the hosts file or in DNS is not guaranteed to have the desired effect, as applications may map the name internally.
+        
+        <q>In the Domain Name System, the name localhost is reserved as a top-level domain name, originally set aside to avoid confusion with the hostname used for loopback purposes.</q>[3] IETF standards prohibit domain name registrars from assigning the name localhost.</p>
+<h1>Special cases</h1>
+    <p><blockquote>The releases of the <abbr>MySQL</abbr> database differentiate between the use of the hostname localhost and the use of the addresses 127.0.0.1 and ::1.</blockquote> [7] When using <abbr>localhost</abbr> as the destination in a client connector interface of an application, the MySQL application programming interface connects to the database using a Unix domain socket, while a TCP connection via the loopback interface requires the direct use of the explicit address.</p>
+<cite>https://en.wikipedia.org/wiki/Localhost</cite>
+<h1>IETF standards</h1>
+<p> The name localhost is reserved for loopback purposes by RFC 6761 (Special-Use Domain Names),[4] which achieved the Proposed Standard maturity level in February 2013. The standard sets forth a number of special considerations governing the use of the name in the Domain Name System:
+
+An IPv4&euro or IPv6&euro address query for the name <u>localhost</u> must always resolve to the respective loopback address, which is specified in a separate standard.
+Applications may resolve the name to a <hr> loopback address <s>themselves</s>, or pass it to the local name resolver mechanisms.
+When a name <s>resolver</s> receives an address (A or AAAA) query for localhost, it should return the appropriate loopback addresses, and negative responses for any other requested record types. Queries for localhost should not be sent to caching name servers.
+To avoid <s>burdening</s> the Domain Name System root servers with traffic, <br> caching name servers should never request name server records for localhost, or forward resolution to authoritative name servers.
+DNS registrars are precluded from delegating domain names in the top-level domain <u>localhost</u>.
+When <s>authoritative</s> name servers receive queries for 'localhost' in spite of the provisions mentioned resolve them appropriately.
+The IPv4 <u>loopback</u> addresses are reserved within the IPv4 address space by the IETF "Special Use IPv4 Addresses" standard (RFC 5735).[5] <br>The reservation can be traced back to the November 1986 "Assigned Numbers" standard (RFC 990).
+
+In contrast, the IETF "IP <br> Version 6&copy Addressing Architecture" standard (RFC 4291) reserves the single IPv6 loopback address ::1 within the IPv6 address space. <hr> The standard precludes the assignment of that address to any physical interface, as well as its use as the source or destination address in any packet sent to remote hosts. Any such packet that is erroneously transmitted is not supposed to be routed, and should be dropped by all routers or hosts that receive it.
+<ul>
+<li>Componente 1 <progress min="0" max="10" value="8">8 di 10</progress><br /> </li>
+<li>Componente 2 <progress min="0" max="10" value="6.5">6.5 di 10</progress><br /></li>
+<li>Componente 3 <progress min="0" max="10" value="9.5">9.5 di 10</progress><br /></li>
+<li>Componente 4 <progress min="0" max="10" value="4.5">4.5 di 10</progress><br /></li>
+<li>Componente 5 <progress min="0" max="10" value="3.0">3 di 10</progress><br /></li>
+</ul>
+<pre>
+Packet processing
+The processing of any packet sent to a loopback address, is <s>implemented</s> in the link layer of the TCP/IP stack. <br> Such packets are never passed to any network interface controller (NIC) or hardware device driver and must not appear outside of a computing system, or be routed by any router. This permits software testing and local services in the absence of any hardware network interfaces.
+</pre>
+<u>Looped-back</u> packets are distinguished from any other packets traversing the TCP/IP stack only by the special IP address they were addressed to. <hr> Thus, the services that ultimately receive them respond according to the specified destination. For example, an HTTP service could route packets addressed to 127.0.0.99:80 and 127.0.0.100:80 to different Web servers, or to a single server that returns different web pages. To simplify such testing, the hosts file may be configured to provide appropriate names for each address.
+
+Packets received on a <u>non-loopback</u> interface with a loopback source or destination address must be dropped. <br> Such packets are sometimes referred to as Martian packets.[6] As with any other bogus packets, they may be malicious and any problems they might cause can be avoided by applying bogon filtering.
+<code>
+Special cases
+The releases of the MySQL database differentiate between the use of the hostname localhost and the use of the addresses 127.0.0.1 and ::1.[7] When using localhost as the destination in a client connector interface of an application, the MySQL application programming interface connects to the database using a Unix domain socket, while a TCP connection via the loopback interface requires the direct use of the explicit address.
+One notable exception to the use of the 127.0.0.0/8 addresses is their use in Multiprotocol Label Switching (MPLS) traceroute error detection, in which their property of not being routable provides a convenient means to avoid delivery of faulty packets to end users.</p>
+<ul>
+<li>Componente 1 <meter min="0" max="10" value="8.0">8 su 10</meter><br /> </li>
+<li>Componente 2 <meter min="0" max="10" value="6.5">6.5 su 10</meter><br /> </li>
+<li>Componente 3 <meter min="0" max="10" value="9.5">9.5 su 10</meter><br /> </li>
+<li>Componente 4 <meter min="0" max="10" value="4.5">4.5 su 10</meter><br /> </li>
+<li>Componente 5 <meter min="0" max="10" value="2.0">2 su 10</meter><br /></li>
+</ul>
+</code>
+<hr>
+</body>
+</html>
