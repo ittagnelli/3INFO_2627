@@ -1,0 +1,51 @@
+<!DOCTYPE html> <!-- HTML5--> 
+<html lang="it"> <!-- Pagina HTML --> 
+<head> <!-- Qui vanno inserite informazioni relative alla pagina ma che non saranno visualizzate --> <!-- sezione meta Fornisce informazioni al web browser e ai motori di ricerca per il processo di indicizzazione --> 
+    <meta charset="UTF-8" /> 
+    <meta name="author" content="Alberto Cavone" /> 
+    <meta name="description" content="Esercizio html_02 - Heading e paragrafi" /> 
+    <meta name="keywords" content="html, heading, paragrafi, esercizio, scuola" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+    <meta http-equiv="refresh" content="100"><!-- Durante la fase di sviluppo permette il refresh automatico della pagina --> 
+    <title>Esercizio html_02</title><!-- titolo della pagina --> 
+    <style> 
+        body {background-color: green;} 
+        h1 {color: yellow;} 
+    </style> 
+    <script> 
+        function myFunction() { 
+            document.getElementById("titolo").innerHTML = "STRUTTURA BASE DI UNA PAGINA WEB"; 
+        } 
+    </script> 
+</head> 
+<body><!-- Corpo principale della pagina HTML--> 
+    <h1 id="titolo">Titolo principale del file esercizio_html_02.txt</h1> 
+    <h2>Primo sottotitolo</h2> 
+    <p>Primo paragrafo del testo.</p> 
+    <p>Secondo paragrafo del testo.</p> 
+    <h2>Secondo sottotitolo</h2> 
+    <p>Altro paragrafo del testo.</p> 
+
+    <!-- Aggiunta Esercizio html_05 (Riferimento: Wikipedia Localhost) -->
+    <h2>Localhost</h2>
+    <p>
+        In <i>computer</i> <i>networking</i>, <strong>localhost</strong> is a <mark>hostname</mark> that refers to the current <b>device</b> used to access it. 
+        It is used to access the <b>network</b> <b>services</b> that are running on the <b>host</b> via the <i>loopback</i> <b>interface</b>.
+    </p>
+    <p>
+        Using the <i>loopback</i> interface bypasses any local <strong>network</strong> interface <strong>hardware</strong>. 
+        The local loopback mechanism may be used to run a <strong>network</strong> service on a host without requiring a physical network interface, or without making the <strong>service</strong> accessible from the networks the computer may be connected to.
+    </p>
+    <p>
+        The name localhost <em>normally</em> resolves to the <mark>IPv4</mark> loopback <mark>address</mark> <mark>127.0.0.1</mark>, and to the <mark>IPv6</mark> loopback address ::1. 
+        The IPv4<sup>[1]</sup> address block 127.0.0.0/8 (which has 2<sup>24</sup> addresses) is <em>specifically</em> reserved for <i>loopback</i> purposes.
+    </p>
+    <p>
+        In older configurations, a system might <del>incorrectly</del> <ins>properly</ins> route <del>external</del> <ins>internal</ins> traffic if the <del>gateway</del> <ins>host</ins> file is <del>corrupted</del> <ins>configured</ins> or <del>missing</del> <ins>updated</ins> by the administrator<sub>root</sub>.
+    </p>
+    <p>
+        <small>Note:</small> <small>Localhost</small> <small>is</small> <small>reserved</small> <small>by</small> IETF standards. 
+        Developers <em>frequently</em> use it to <em>safely</em> test web applications <em>locally</em>.
+    </p>
+</body> 
+</html>

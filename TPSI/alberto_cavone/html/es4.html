@@ -1,0 +1,48 @@
+<!DOCTYPE html> <!-- HTML5-->
+<html lang="it"> <!-- Pagina HTML -->
+<head> <!-- Qui vanno inserite informazioni relative alla pagina ma che non saranno visualizzate -->
+  <!-- sezione meta Fornisce informazioni al web browser e ai motori di ricerca per il processo di indicizzazione -->
+  <meta charset="UTF-8" />
+  <meta name="author" content="Alberto Cavone" />
+  <meta name="description" content="Template HTML - Localhost" />
+  <meta name="keywords" content="template, html, lezioni, scuola, localhost" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="refresh" content="100"><!-- Durante la fase di sviluppo permette il refresh automatico della pagina -->
+  <title>cavone_esercizio_html_04</title><!-- titolo della pagina -->
+  <style>
+    body {background-color: rgb(1, 26, 29); color: white;}
+    h1 {color: rgb(183, 110, 14);}
+  </style>
+  <script>
+    function myFunction() {
+      document.getElementById("titolo").innerHTML = "STRUTTURA BASE DI UNA PAGINA WEB - LOCALHOST";
+    }
+  </script>
+</head>
+<body><!-- Corpo principale della pagina HTML-->
+  <center>
+    <h1 id="titolo">Struttura base di una pagina web</h1>
+    <br/><br/>
+
+    <!-- 2. Immagine come risorsa esterna (link assoluto) -->
+    <p>Risorsa esterna (link assoluto):</p>
+    <img src="https://wikimedia.org" alt="Logo Linux associato a server locali" width="20%"/>
+    <br/><br/>
+
+    <!-- 3. Immagine come risorsa interna (link relativo) -->
+    <!-- Ricorda di salvare un'immagine chiamata "localhost.png" nella stessa cartella di questo file HTML -->
+    <p>Risorsa interna (link relativo):</p>
+    <img src="localhost.png" alt="Schema rete localhost 127.0.0.1" width="30%"/>
+    <br/><br/>
+
+    <!-- 4. Immagine che sia anche un link ad una pagina esterna -->
+    <p>Immagine cliccabile verso Wikipedia (Localhost):</p>
+    <a href="https://en.wikipedia.org/wiki/Localhost" target="_blank">
+      <img src="https://wikimedia.org" alt="Vai all'articolo Localhost su Wikipedia" width="15%"/>
+    </a>
+    <br/><br/>
+
+    <div><button type="button" onclick="myFunction()">Prova a premere</button></div>
+  </center>
+</body>
+</html>

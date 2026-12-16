@@ -1,0 +1,55 @@
+<!DOCTYPE html> <!-- HTML5-->
+<html lang="it"> <!-- Pagina HTML -->
+<head>
+<!-- Qui vanno inserite informazioni relative alla pagina ma che non saranno visualizzate -->
+<!-- sezione meta Fornisce informazioni al web browser e ai motori di ricerca per il processo di indicizzazione -->
+<meta charset="UTF-8" />
+<meta name="author" content="Alberto Cavone" />
+<meta name="description" content="Template HTML" />
+<meta name="keywords" content="template, html, lezioni, scuola" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="refresh" content="100"><!-- Durante la fase di sviluppo permette il refresh automatico della pagina -->
+<title>Esercizio html_07 - Localhost</title><!-- titolo della pagina -->
+<style>
+body {background-color: powderblue;}
+h1 {color: blue;}
+</style>
+<script>
+function myFunction() {
+  document.getElementById("titolo").innerHTML = "STRUTTURA BASE DI UNA PAGINA WEB";
+}
+</script>
+</head>
+<body><!-- Corpo principale della pagina HTML-->
+<center>
+<h1 id="titolo">Struttura base di una pagina web</h1>
+<br/><br/>
+<img src="https://source.unsplash.com/collection/94734566/1920x1080" width="60%"/>
+<div><button type="button" onclick="myFunction()">Prova a premere</button></div>
+
+<br/>
+
+<!-- Contenuto aggiunto per Esercizio html_07 -->
+<h2>Localhost</h2>
+
+<p>
+  In informatica, il termine <u>localhost</u> indica il <u>computer</u> locale su cui gira un <u>programma</u> o un <u>servizio</u> di <u>rete</u>.
+  Prima si usavano indirizzi <s>vecchi</s>, <s>sbagliati</s>, <s>lenti</s>, <s>esterni</s> o <s>manuali</s> per fare test.
+</p>
+
+<p>
+  Comando Linux per verificare la connessione locale: <code>ping localhost</code>
+</p>
+
+<pre>
+127.0.0.1   localhost
+::1         localhost
+</pre>
+
+<p>
+  Articolo originale: <a href="https://en.wikipedia.org/wiki/Localhost">Wikipedia - Localhost</a>
+</p>
+
+</center>
+</body>
+</html>
