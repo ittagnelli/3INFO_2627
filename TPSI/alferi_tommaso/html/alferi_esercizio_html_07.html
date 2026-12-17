@@ -1,0 +1,66 @@
+<!DOCTYPE html> <!-- HTML5-->
+<html lang="it"> <!-- Pagina HTML -->
+<head>
+    <!-- Qui vanno inserite informazioni relative alla pagina ma che non saranno visualizzate -->
+    <!-- sezione meta Fornisce informazioni al web browser e ai motori di ricerca per il processo di indicizzazione -->
+    <meta charset="UTF-8" />
+    <meta name="author" content="Alferi Tommaso" />
+    <meta name="description" content="Template HTML" />
+    <meta name="keywords" content="template, html, lezioni, scuola" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="100"><!-- Duranbte la fase di sviluppo permette il refresh  automatico della pagina  -->
+    <title>Prima pagina HTML</title><!-- titolo della pagina -->
+    <style>
+      body {background-color: whitesmoke;}
+      h1 {color: goldenrod;}
+    </style>
+    <script>
+      function myFunction() { 
+        document.getElementById("titolo").innerHTML = "STRUTTURA BASE DI UNA PAGINA WEB";
+      }
+    </script>
+</head>
+<body><!-- Corpo principale della pagina HTML-->
+    <center>
+       <!-- Punto 3: Titolo principale della pagina (usare un solo h1) -->
+    <h1>Introduzione allo sviluppo Web</h1>
+
+    <!-- Punto 4: Suddivisione in paragrafi -->
+    <p>
+       La creazione di <a href= "https://it.wikipedia.org/wiki/Pagina_web">pagine web</a> si basa su un insieme di linguaggi standard che collaborano tra loro per permettere ai browser di interpretare, organizzare e visualizzare correttamente sia i contenuti testuali che gli elementi multimediali su diversi dispositivi.
+Nello specifico, questo processo si fonda su tre tecnologie principali:
+1 <span  style="background-color: green;">HTML</span> <b>(HyperText Markup Language)</b>: definisce la <mark>struttura logica</mark> e l'impaginazione dei contenuti, come <mark>titoli</mark>, paragrafi, immagini e collegamenti ipertestuali.
+2 <span style="background-color: red;">CSS</span> (Cascading Style Sheets): <em>gestisce l'aspetto</em> visivo e la <b>formattazione</b>, regolando colori, <del>caratteri</del>, margini e l'adattamento del <b>layout</b> alle varie dimensioni degli schermi (design responsivo)<sub>3</sub>.
+3 <span  style="background-color: yellow">JavaScript</span>: aggiunge <em>interattività</em> e dinamismo alla pagina, consentendo di aggiornare i contenuti in <b>tempo reale</b> e rispondere alle <ins>azioni</ins> dell'utente senza dover <mark>ricaricare</mark> l'intero documento <sup>2</sup>.
+
+    </p>
+
+    <!-- Punto 3: Sottotitolo di primo livello (sezione) -->
+    <h2>Il linguaggio HTML</h2>
+
+   <pre> <p>
+       <a href="https://it.wikipedia.org/wiki/HTML" >HTML</a> è <abbr>l'acronimo</abbr> di
+       <b>HyperText 
+        Markup 
+        Language</b>.
+          <span style="background-color: #0056b3; color: #ffffff; padding: 2px 6px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone;">Non è un linguaggio di programmazione, ma un<a href="https://it.wikipedia.org/wiki/Linguaggio_di_markup">linguaggio di marcatura </a> utilizzato per definire la struttura logica di una pagina.</span>
+    </p> </pre>
+    <p>
+        <q>Attraverso</q> l'uso di <abbr>specifici</abbr> marcatori chiamati <em>tag</em>, è possibile <q>indicare al browser</q> quali parti del testo sono <small>titoli</small>, <abbr>paragrafi</abbr>, <small>elenchi</small> o <q>collegamenti ipertestuali</q>.
+    </p>
+   <p> Spesso negli articoli informatici vengono riportati comandi o porzioni di codice.
+Per farlo in modo corretto usa il tag <b>code</b>.<br>
+Per installare vscode in Linux usa il comando: <code>apt install vscode</code></p>
+      <img src="https://www.corriere.it/methode_image/2021/06/16/Tecnologia/Foto%20Tecnologia%20-%20Trattate/BernersAP82028-kruF-U3270766440106EzC-656x492@Corriere-Web-Sezioni.jpg" alt="Creatore di HTML">
+      <img src="LS3_4919_(cropped) (1).jpg" >
+      <a href="https://www.fastweb.it/fastweb-plus/digital-magazine/biografia-di-tim-berners-lee/" target="_blank">
+  <img src="640x360.jpg" alt="Vai al sito esterno">
+</a>
+
+<blockquote>«Ho regalato il World Wide Web perché pensavo che avrebbe funzionato solo se fosse stato per tutti.»</blockquote>
+<cite>«La logica ti può portare da A a B, l'immaginazione ti può portare ovunque.»</cite>
+
+        <div><button type="button" onclick="myFunction()">Prova a premere</button></div>
+    </center>
+</body>
+</html>

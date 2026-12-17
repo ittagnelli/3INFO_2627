@@ -1,0 +1,53 @@
+<!DOCTYPE html> <!-- HTML5-->
+<html lang="it"> <!-- Pagina HTML -->
+<head>
+    <!-- Qui vanno inserite informazioni relative alla pagina ma che non saranno visualizzate -->
+    <!-- sezione meta Fornisce informazioni al web browser e ai motori di ricerca per il processo di indicizzazione -->
+    <meta charset="UTF-8" />
+    <meta name="author" content="Alferi Tommaso" />
+    <meta name="description" content="Template HTML" />
+    <meta name="keywords" content="template, html, lezioni, scuola" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="100"><!-- Duranbte la fase di sviluppo permette il refresh  automatico della pagina  -->
+    <title>Prima pagina HTML</title><!-- titolo della pagina -->
+    <style>
+      body {background-color: whitesmoke;}
+      h1 {color: goldenrod;}
+    </style>
+    <script>
+      function myFunction() { 
+        document.getElementById("titolo").innerHTML = "STRUTTURA BASE DI UNA PAGINA WEB";
+      }
+    </script>
+</head>
+<body><!-- Corpo principale della pagina HTML-->
+    <center>
+       <!-- Punto 3: Titolo principale della pagina (usare un solo h1) -->
+    <h1>Introduzione allo sviluppo Web</h1>
+
+    <!-- Punto 4: Suddivisione in paragrafi -->
+    <p>
+       La creazione di <a href= "https://it.wikipedia.org/wiki/Pagina_web">pagine web</a> si basa su un insieme di linguaggi standard che collaborano tra loro per permettere ai browser di interpretare, organizzare e visualizzare correttamente sia i contenuti testuali che gli elementi multimediali su diversi dispositivi.
+Nello specifico, questo processo si fonda su tre tecnologie principali:
+1 <span  style="background-color: green;">HTML</span> (HyperText Markup Language): definisce la struttura logica e l'impaginazione dei contenuti, come titoli, paragrafi, immagini e collegamenti ipertestuali.
+2 <span style="background-color: red;">CSS</span> (Cascading Style Sheets): gestisce l'aspetto visivo e la formattazione, regolando colori, caratteri, margini e l'adattamento del layout alle varie dimensioni degli schermi (design responsivo).
+3 <span  style="background-color: blue">JavaScript</span>: aggiunge interattività e dinamismo alla pagina, consentendo di aggiornare i contenuti in tempo reale e rispondere alle azioni dell'utente senza dover ricaricare l'intero documento.
+
+    </p>
+
+    <!-- Punto 3: Sottotitolo di primo livello (sezione) -->
+    <h2>Il linguaggio HTML</h2>
+
+    <p>
+       <a href="https://it.wikipedia.org/wiki/HTML" >HTML</a> è l'acronimo di HyperText Markup Language.  <span style="background-color: #0056b3; color: #ffffff; padding: 2px 6px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone;">Non è un linguaggio di programmazione, ma un<a href="https://it.wikipedia.org/wiki/Linguaggio_di_markup">linguaggio di marcatura </a> utilizzato per definire la struttura logica di una pagina.</span>
+    </p>
+    <p>
+        Attraverso l'uso di specifici marcatori chiamati tag, è possibile indicare al browser quali parti del testo sono titoli, paragrafi, elenchi o collegamenti ipertestuali.
+    </p>
+
+
+
+        <div><button type="button" onclick="myFunction()">Prova a premere</button></div>
+    </center>
+</body>
+</html>
