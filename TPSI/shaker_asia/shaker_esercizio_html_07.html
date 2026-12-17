@@ -1,69 +1,60 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Localhost - Esercizio html_07</title>
+    <meta charset="UTF-8">
+    <title>Localhost - Esercizio 07</title>
 </head>
 <body>
-  <h1>Localhost</h1>
-  <p>
-    In <b>computer</b> <b>networking</b>, <b>localhost</b> is a <b>hostname</b>
-    that refers to the current <b>device</b> used to access it.
-  </p>
-  <p>
-    It is used to access the <strong>network</strong> <strong>services</strong>
-    that are <strong>running</strong> on the <strong>host</strong> via the
-    <strong>loopback</strong> interface.
-  </p>
-  <blockquote cite="https://wikipedia.org">
-    Using the <i>loopback</i> interface bypasses any <i>local</i>
-    <i>network</i> <i>interface</i> <i>hardware</i>.
-  </blockquote>
-  <p>
-    In networking manuals it is often described as <q>the local host</q>,
-    <q>this computer</q>, or <q>loopback destination</q>.
-  </p>
-  <p>
-    The local mechanism may be used to run a <em>service</em> on a host
-    without requiring a <em>physical</em> <em>connection</em>, or when
-    <em>testing</em> software during <em>development</em>.
-  </p>
-  <p>
-    <abbr title="Internet Protocol version 4">IPv4</abbr> network standards
-    reserve <mark>127.0.0.0/8</mark> (more than <mark>16</mark>
-    <mark>million</mark> addresses) for <mark>loopback</mark>
-    <mark>purposes</mark>, managed by
-    <abbr title="Internet Assigned Numbers Authority">IANA</abbr> and documented
-    by the <abbr title="Internet Engineering Task Force">IETF</abbr>.
-  </p>
-  <p>
-    That means any <small>packet</small> <small>sent</small>
-    <small>to</small> <small>any</small> <small>of</small> those addresses
-    is looped back, as explained in <cite>RFC 1122 (Requirements for Internet Hosts)</cite>.
-  </p>
-  <p>
-    <del>Old</del> <del>static</del> <del>manual</del> <del>routing</del>
-    <del>rules</del> were replaced by
-    <ins>automatic</ins> <ins>kernel</ins> <ins>loopback</ins>
-    <ins>handling</ins> <ins>defaults</ins>.
-  </p>
-  <p>
-    Key terms: <u>loopback</u>, <u>interface</u>, <u>socket</u>, <u>route</u>
-    and <u>address</u>.
-  </p>
-  <p>
-    Deprecated entries: <s>gateway</s>, <s>bridge</s>, <s>modem</s>,
-    <s>proxy</s> and <s>relay</s>.
-  </p>
-  <p>
-    To test connectivity from Linux, run <code>ping -c 4 localhost</code>.
-  </p>
-  <pre>
+
+    <h1>Localhost</h1>
+
+    <p style="background-color: blue; color: white; padding: 10px;">
+        In computer networking, <ins>localhost is a standard hostname</ins> that refers to the current device used to access it.
+    </p>
+
+    <!-- Punto 2: Immagine come risorsa esterna (link assoluto) -->
+    <h3>Risorsa esterna (Link Assoluto)</h3>
+    <img src="https://wikimedia.org" alt="Operating System Networking" width="250">
+
+    <p>
+        It is used to access the <a href="https://wikipedia.org" target="_blank">network</a>
+        services that are running on the <span style="color: green;">host</span> via the
+        <a href="https://wikipedia.org" target="_blank">loopback</a> network interface.
+        Using the loopback interface <del>requires physical network adapter hardware</del> bypasses any local <span style="color: red;">network</span> interface hardware.
+    </p>
+
+    <!-- Punto 3: Immagine come risorsa interna (link relativo) -->
+    <h3>Risorsa interna (Link Relativo)</h3>
+    <img src="internet_map.jpg" alt="Mappa della rete" width="250">
+
+    <p style="background-color: blue; color: white; padding: 10px;">
+        The name localhost normally resolves to the IPv4 loopback address 127.0.0.1, and to the IPv6 loopback address ::1.
+    </p>
+
+    <p>
+        The <a href="https://wikipedia.org" target="_blank">IPv4</a> standard reserves
+        the entire <span style="color: blue;">address</span> block 127.0.0.0/8 for loopback purposes.
+        In <a href="https://wikipedia.org" target="_blank">IPv6</a>, the
+        <span style="color: green;">loopback</span> address is written as ::1, which is a
+        <span style="color: red;">compressed</span> form of the 128-bit address defined by the
+        <a href="https://wikipedia.org" target="_blank">IETF</a>.
+    </p>
+
+    <!-- Punto 4 e 5 Esercizio 07: Comando Linux e testo preformattato -->
+    <h3>Comando Linux di test</h3>
+    <p>Per verificare il funzionamento dell'interfaccia di loopback su Linux si usa il comando: <code>ping -c 4 localhost</code></p>
+
+    <h3>Configurazione file hosts (Testo preformattato)</h3>
+    <pre>
 127.0.0.1   localhost
 ::1         localhost
-  </pre>
-  <p>
-    IP<sup>4</sup> uses 127.0.0.1 and an example index notation is a<sub>1</sub>.
-  </p>
+    </pre>
+
+    <!-- Immagine cliccabile verso pagina esterna -->
+    <h3>Immagine cliccabile verso pagina esterna</h3>
+    <a href="https://en.wikipedia.org/wiki/Localhost" target="_blank">
+        <img src="https://wikimedia.org" alt="Vai a Wikipedia Localhost" width="150">
+    </a>
+
 </body>
 </html>

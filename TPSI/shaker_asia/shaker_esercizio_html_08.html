@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Localhost - Esercizio 08</title>
+</head>
+<body>
+
+    <h1>Localhost</h1>
+
+    <p style="background-color: blue; color: white; padding: 10px;">
+        In computer networking, <ins>localhost is a standard hostname</ins> that refers to the current device used to access it.<br>
+        The name localhost is reserved for loopback purposes.<br>
+        It is used to access network services running on the host.
+    </p>
+
+    <hr>
+
+    <h3>Risorsa esterna (Link Assoluto)</h3>
+    <img src="https://wikimedia.org" alt="Operating System Networking" width="250">
+
+    <p>
+        It is used to access the <a href="https://wikipedia.org" target="_blank">network</a>
+        services that are running on the <span style="color: green;">host</span> via the
+        <a href="https://wikipedia.org" target="_blank">loopback</a> network interface.<br>
+        Using the loopback interface <del>requires physical network adapter hardware</del> bypasses any local <span style="color: red;">network</span> interface hardware.<br>
+        Any packet sent to this address is looped back.<br>
+        It never leaves the local computer.
+    </p>
+
+    <hr>
+
+    <h3>Risorsa interna (Link Relativo)</h3>
+    <img src="internet_map.jpg" alt="Mappa della rete" width="250">
+
+    <p style="background-color: blue; color: white; padding: 10px;">
+        The name localhost normally resolves to the IPv4 loopback address 127.0.0.1, and to the IPv6 loopback address ::1.
+    </p>
+
+    <h3>Comando Linux e file hosts</h3>
+    <p>Comando di test: <code>ping -c 4 localhost</code></p>
+    <pre>
+127.0.0.1   localhost
+::1         localhost
+    </pre>
+
+    <hr>
+
+    <h3>Statistiche e Avanzamento Rete (Meter e Progress Bar)</h3>
+    <p>
+        Utilizzo blocco IPv4 (127.0.0.0/8): <meter value="25" min="0" max="100">25%</meter><br>
+        Stabilità interfaccia Loopback: <meter value="100" min="0" max="100">100%</meter><br>
+        Latenza pacchetti locali: <meter value="5" min="0" max="100">5%</meter><br>
+        Carico CPU servizio locale: <meter value="40" min="0" max="100">40%</meter><br>
+        Sicurezza connessione locale: <meter value="95" min="0" max="100">95%</meter>
+    </p>
+
+    <p>
+        Risoluzione DNS locale: <progress value="100" max="100">100%</progress><br>
+        Test Ping IPv4 (127.0.0.1): <progress value="80" max="100">80%</progress><br>
+        Test Ping IPv6 (::1): <progress value="60" max="100">60%</progress><br>
+        Caricamento server web locale: <progress value="90" max="100">90%</progress><br>
+        Verifica file hosts: <progress value="100" max="100">100%</progress>
+    </p>
+
+    <h3>Immagine cliccabile verso pagina esterna</h3>
+    <a href="https://en.wikipedia.org/wiki/Localhost" target="_blank">
+        <img src="https://wikimedia.org" alt="Vai a Wikipedia Localhost" width="150">
+    </a>
+
+</body>
+</html>
